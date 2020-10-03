@@ -3,4 +3,6 @@
 ### Projects Target
 
 * create branch
-* understand git merge and rebase sunnysinghdev/hello-world/#1
+* understand git merge and rebase #1
+
+Problem faced #1 refrencing issue ticket.
